@@ -1,0 +1,25 @@
+/* Frostfern Curling page shell: one centred rink, deep-pine hall around it. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1d24; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, #1d4350 0%, rgba(29, 67, 80, 0) 62%),
+    radial-gradient(900px 600px at 88% 112%, #12303a 0%, rgba(18, 48, 58, 0) 60%),
+    #0b1d24;
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+#rink {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(168, 216, 222, 0.16);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+#fallback { display: none; color: #cfe8ec; text-align: center; }
